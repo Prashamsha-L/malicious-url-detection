@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Safety Information</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+</head>
+<body>
+    <div class="container info">
+        <header>
+            <h1>Stay Safe Online: Understanding URL Safety</h1>
+        </header>
+        <main>
+            <h2>Common URL-Based Threats</h2>
+            <p>Cybercriminals use several tricks to disguise malicious URLs. Here are a few common ones:</p>
+            <ul>
+                <li><strong>Phishing Links</strong>: URLs that mimic legitimate websites to steal login credentials or personal data.</li>
+                <li><strong>URL Shorteners</strong>: Short links that obscure the destination URL, often leading to harmful sites.</li>
+                <li><strong>Typo-Squatting</strong>: URLs that look like popular sites but have slight spelling variations (e.g., "www.paypa1.com" instead of "www.paypal.com").</li>
+                <li><strong>Hidden Malware Links</strong>: Links that automatically download malicious software when clicked.</li>
+            </ul>
+
+            <h2>What are the measures to take if URL is malicious?</h2>
+            <p>Here are some steps you can take to verify a URL’s authenticity:</p>
+            <ol>
+                <li><strong>Do Not Click the Link</strong>: Close the website or pop-up immediately if you accidentally land on a suspicious page. Avoid clicking any links in unsolicited emails or messages from unknown sources.</li>
+                <li><strong>Report the Link</strong>: If you suspect the link is part of a phishing scam or contains malware,
+                    <li>1.Report to the website owner.</li>
+                    <li>2.Report to anti-phishing organizations</li>
+                    <li>3.Report to your internet service provider (ISP)</li></li>
+                <li><strong>Clean your Browser History and Cache</strong>: Manually clear the cache, cookies, and history from your browser settings</li> 
+                <li><strong>Change your Passwords</strong>: Immediately change your passwords, especially for sensitive accounts like banking, email, or social media accounts.</li>
+
+            <h2>Cybersecurity Resources</h2>
+            <p>Here are a few trusted sources where you can learn more about staying safe online:</p>
+            <ul>
+                <li><a href="https://cybercrime.gov.in/webform/Crime_NodalGrivanceList.aspx" target="_blank">National Cyber Crime Reporting Portal</a> - Toll-free number for cyber crime in India is 1930.</li>
+                <li><a href="https://cybercrime.gov.in/Webform/crmcondi.aspx" target="_blank">Filling complaint on NCCRP </a> - Complaints to report cyber crimes through online.</li>
+                <li><a href="https://www.consumer.ftc.gov/" target="_blank">FTC Consumer Information</a> - Resources on recognizing and reporting scams.</li>
+            </ul>
+
+            <nav>
+                <a href="{{ url_for('index1') }}" class="btn">Back to Home</a>
+                <a href="{{ url_for('checker') }}" class="btn">Check a URL</a>
+                
+            </nav>
+        </main>
+        <footer>
+            <p>&copy; 2024 URL Safety Checker</p>
+        </footer>
+    </div>
+</body>
+</html>

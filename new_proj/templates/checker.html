@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Safety Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+</head>
+<body>
+    <div class="container checker">
+        <header>
+            <h1>Check a URL for Safety</h1>
+            <p>Enter a URL below to analyze its safety</p>
+        </header>
+        <main>
+            <input type="text" id="urlInput" placeholder="e.g., https://example.com">
+            <button onclick="checkUrl()">Check URL</button>
+            
+            <div id="result"></div>
+            <!-- -- -->
+            <div id="urlChecker">
+                
+                <div id="resultDiv"></div>
+                <button id="continueButton" style="display: none;">Continue</button>
+            </div>
+            
+            <div id="advice" class="hidden">
+                <h2>🚨 Suggested Actions:</h2>
+                <ul id="adviceList"></ul>
+            </div>
+            
+            <h2>Checked URL History   </h2>
+            
+            <div id="history">
+                <p>No URLs checked yet.</p>
+            </div>
+            <button id="clearHistoryButton" onclick="clearUrlHistory()">Clear History</button>
+            <br>
+            <nav>
+                <a href="{{ url_for('index1') }}" class="btn">Back to Home</a>
+                <a href="{{ url_for('info') }}" class="btn">Learn About URL Safety</a>
+               
+            </nav>
+        </main>
+        <footer>
+            <p>&copy; 2024 URL Safety Checker</p>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <!-- <script src="static/script.js"></script> -->
+</body>
+</html>

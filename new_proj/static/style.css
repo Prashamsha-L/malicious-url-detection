@@ -1,0 +1,160 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #1E90FF; /* Blue */
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    color: #00BFFF;
+}
+
+p, ul, ol {
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+ul, ol {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin: 8px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #1E90FF;
+}
+
+a:hover {
+    color: #00BFFF;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #106ac5;
+    color: #FFFFFF;
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px;
+    transition: background-color 0.3s ease;
+
+}
+
+.btn:hover {
+    background-color: #f9fafa;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* Checker Page */
+.checker input[type="text"] {
+    padding: 10px;
+    width: 80%;
+    margin-top: 20px;
+    border: 2px solid #00BFFF;
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    font-size: 1rem;
+}
+
+.checker button {
+    padding: 10px 20px;
+    background-color: #00BFFF;
+    border: none;
+    color: #FFFFFF;
+    margin-top: 20px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.checker button:hover {
+    background-color: #1E90FF;
+}
+
+/* General Button Styling */
+#clearHistoryButton {
+    background-color: #4CAF50; /* Green fill */
+    color: white;             /* White text for contrast */
+    font-size: 16px;          /* Button text size */
+    padding: 10px 18px;       /* Padding for the rounded rectangular shape */
+    border: none;             /* Remove default border */
+    border-radius: 25px;      /* Curved ends */
+    cursor: pointer;          /* Pointer cursor on hover */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    font-weight: bold;        /* Bold text */
+    text-transform: uppercase; /* Make text uppercase */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+/* Hover Effect */
+#clearHistoryButton:hover {
+    background-color: #45a049; /* Slightly darker green on hover */
+}
+
+/* Active Effect (When Clicked) */
+#clearHistoryButton:active {
+    background-color: #3e8e41; /* Even darker green when clicked */
+}
+
+
+
+
+#result {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#result.malicious {
+    color: #FF6347; /* Red */
+}
+
+#result.safe {
+    color: #32CD32; /* Green */
+}
+
+.hidden {
+    display: none;
+}
+
+#advice ul {
+    padding-left: 20px;
+}
+
+/* Home & Info Pages */
+.home {
+    text-align: center;
+}

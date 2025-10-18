@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Safety Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+</head>
+<body>
+    <div class="container home">
+        <header>
+            <h1>Welcome to the URL Safety Checker</h1>
+            <p>Ensure that the URLs you visit are safe and secure from online threats.</p>
+        </header>
+        <main>
+            <nav>
+                <a href="{{ url_for('checker') }}" class="btn">Check a URL</a>
+                <a href="{{ url_for('info') }}" class="btn">Learn About URL Safety</a>
+            </nav>
+        </main>
+        <script>
+        
+            let x = '{{xx}}';
+            let num = x*100;
+            if (0<=x && x<0.50){
+                num = 100-num;
+            }
+            let txtx = num.toString();
+            if(x<=1 && x>=0.50){
+                var label = "Website is "+txtx +"% safe to use...";
+                document.getElementById("prediction").innerHTML = label;
+                document.getElementById("button1").style.display="block";
+            }
+            else if (0<=x && x<0.50){
+                var label = "Website is "+txtx +"% unsafe to use..."
+                document.getElementById("prediction").innerHTML = label ;
+                document.getElementById("button2").style.display="block";
+            }
+        
+    </script>
+        <footer>
+            <p>&copy; 2024 URL Safety Checker</p>
+        </footer>
+    </div>
+</body>
+</html>
